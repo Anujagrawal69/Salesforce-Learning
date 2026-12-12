@@ -1,0 +1,29 @@
+<template>
+    <Lightning-card title="Accounts List">
+        <div class="slds-m-around_medium">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Account Name</th>
+                        <th>Phone</th>
+                        <th>Rating</th>
+                        <th>Account Summary</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <template for:each={accountList} for:item="account">
+                        <tr key={account.Id}>
+                            <td>{account.Name}</td>
+                            <td>{account.Phone}</td>
+                            <td>{account.Rating}</td>
+                            <td>
+                                <lightning-button label={account.buttonLabel} variant={account.buttonVariant} onclick={selectAccountButtonHandler} data-id={account.Id}></lightning-button>
+                            </td>
+                        </tr>
+                    </template>
+                </tbody>
+            </table>
+        </div>
+    </Lightning-card>
+</template>

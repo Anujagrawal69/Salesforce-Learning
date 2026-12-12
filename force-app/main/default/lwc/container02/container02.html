@@ -1,0 +1,9 @@
+<template>
+    <template for:each={productList} for:item="product">
+        <p key={product.id}>
+            {product.productName}
+            <br>
+            <c-child-component02 product-rating={product.productRating}></c-child-component02>
+        </p>
+    </template>
+</template>

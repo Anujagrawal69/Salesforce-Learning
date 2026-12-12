@@ -1,0 +1,33 @@
+<template>
+    <lightning-card title="Show Accounts Based on Industry Using Imperative Calls">
+        <div class="slds-m-around_large slds-grid slds-wrap">
+            <div class="slds-col slds-size_1-of-2">
+                <lightning-input value={industry} onchange={handleAccountSearch} type="text"
+                    label="Enter Account Industry" required></lightning-input>
+            </div>
+        </div>
+        <div class="slds-m-top_small slds-m-left_large">
+            <lightning-button variant="brand" label="Search" onclick={searchAccountByIndustry}></lightning-button>
+        </div>
+        <table class="slds-m-around_x-large">
+            <thead>
+                <tr>
+                    <th>Account Name</th>
+                    <th>Industry</th>
+                    <th>Phone</th>
+                    <th>Service Level Agreement (SLA)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <template for:each={accountList} for:item="account">
+                    <tr key={account.Id}>
+                        <td>{account.Name}</td>
+                        <td>{account.Industry}</td>
+                        <td>{account.Phone}</td>
+                        <td>{account.SLA__c}</td>
+                    </tr>
+                </template>
+            </tbody>
+        </table>
+    </lightning-card>
+</template>

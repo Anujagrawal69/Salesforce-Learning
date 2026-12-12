@@ -1,0 +1,18 @@
+<template>
+    <lightning-card title="One way binding">
+        Hi {name}!, your total score is {totalScore}, with the completion of duration {durationWatchedInHours} minutes
+        till
+        {currentDate}
+    </lightning-card>
+    <lightning-card title="Two way binding">
+        <lightning-input value={gender} type="text" label="Enter Your Gender" onchange={inputHandler}></lightning-input>
+        <br>
+        Your Gender is {gender}
+    </lightning-card>
+    <lightning-card title="Getter  Setter">
+        Getter: {minutesWatched}
+
+        <lightning-input type="number" onchange={handleSetter}></lightning-input>
+        Setter: {minutesWatched}
+    </lightning-card>
+</template>

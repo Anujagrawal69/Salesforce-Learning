@@ -1,0 +1,17 @@
+<template>
+    <lightning-card title="Trying One-way Binding">
+        <div class="slds-p-around_small">
+            The employee name is {name}. Its gender is {gender} and age is {age}.
+        </div>
+    </lightning-card>
+    <lightning-card title="Trying Two-way Binding">
+        <div class="slds-p-around_small">
+            <lightning-input type="text" onchange={onchangeHandler} value={xyz}
+                label="Please enter your domain here"></lightning-input>
+            You wrote something as {domain}, right?
+            <br>
+            <lightning-input type="number" label="type here" onchange={doSomething}></lightning-input>
+            <h2>{calculatePoints}</h2>
+        </div>
+    </lightning-card>
+</template>

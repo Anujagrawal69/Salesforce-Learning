@@ -1,0 +1,17 @@
+<template>
+    <lightning-card title="Reactivity Checker">
+        <div class="slds-m-around_medium">
+            <c-reactivity-child my-address={myAddress}></c-reactivity-child>
+            <template for:each={myPersonalDetails} for:item="item">
+                Greetings: {item.secondMessage}
+                <br key={item.id}>
+                <template for:each={item.someOtherDetails} for:item="detail">
+                    Festival: {detail.festivalName}
+                    <br key={detail.id}>
+                </template>
+            </template>
+            <br>
+            <lightning-button label="Check Reactivity" onclick={handleReactivity}></lightning-button>
+        </div>
+    </lightning-card>
+</template>

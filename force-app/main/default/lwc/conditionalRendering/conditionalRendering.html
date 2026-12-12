@@ -1,0 +1,25 @@
+<template>
+    <div class="slds-card slds-m-around_medium">
+        <lightning-button variant="brand" label="Doraemon" title="Doraemon" onclick={handle1}
+            class="slds-m-left_x-small">
+        </lightning-button>
+        <lightning-button variant="brand" label="Sinchan" title="Sinchan" onclick={handle2}
+            class="slds-m-left_x-small"></lightning-button>
+        <lightning-button variant="brand" label="Ben10" title="Ben10" onclick={handle3}
+            class="slds-m-left_x-small"></lightning-button>
+        <br>
+        <template lwc:if={showCartoons}>
+            <template lwc:if={showDoraemon}>
+                I'm Doraemon
+            </template>
+            <template lwc:if={showSinchan}>
+                I'm Sinchan
+            </template>
+            <template lwc:if={showBen10}> I'm Ben10
+            </template>
+        </template>
+        <template lwc:else>
+            The buttons are off, I think.
+        </template>
+    </div>
+</template>

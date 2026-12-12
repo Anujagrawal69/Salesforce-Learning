@@ -1,0 +1,12 @@
+<template>
+    <lightning-card title="Parent Lifecycle Hook">
+        <div class="slds-m-around_medium">
+            Hi Folks! <br>
+            My parents has
+            <template lwc:if={isSmokingAllowed}> allowed Smoking!</template>
+            <template lwc:else> restricted Smoking!</template>
+            <c-child-lifecycle-hook01 is-smoking-allowed-at-home={isSmokingAllowed}></c-child-lifecycle-hook01>
+            <lightning-button variant="brand" label="Change Mode" onclick={handleParentClick}></lightning-button>
+        </div>
+    </lightning-card>
+</template>

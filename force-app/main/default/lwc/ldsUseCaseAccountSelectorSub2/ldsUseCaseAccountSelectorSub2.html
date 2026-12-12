@@ -1,0 +1,12 @@
+<template>
+    <lightning-card title="Account Unique Identifier">
+        <div class="slds-m-around_medium">
+            <div lwc:if={dataReceived}>
+                You have selected an Account with Id <b> {accountInfo.Id}</b>
+            </div>
+            <div lwc:else>
+                <b>Please select an Account to see its Id!</b>
+            </div>
+        </div>
+    </lightning-card>
+</template>

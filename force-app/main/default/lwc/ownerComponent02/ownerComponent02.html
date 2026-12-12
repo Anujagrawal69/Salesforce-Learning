@@ -1,0 +1,7 @@
+<template>
+    <lightning-card title="Component Composition">
+        <template lwc:if={isProductAvailable}>
+            <c-container-02 product-list={productList}></c-container-02>
+        </template>
+    </lightning-card>
+</template>

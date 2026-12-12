@@ -1,0 +1,23 @@
+<template>
+    <lightning-card title="Salesforce Import Statements in LWC">
+        <h1>Client Form Factor</h1>
+        Device Information: {deviceInfo}
+        <br> <br>
+        <h1>Internalization Module</h1>
+        <ul>
+            <li>Language: {language}</li>
+            <li>Direction of Text: {directionOfText}</li>
+            <li>Locale: {locale}</li>
+            <li>Currency Code: {currencyCode}</li>
+            <li>Time zone: {timeZone}</li>
+        </ul> <br>
+        <h1>User Module</h1>
+        User Id: {userId} <br>
+        Is Guest User? {isGuestUser}
+        <br><br>
+        <h1>Permission Module</h1>
+        Does the user have View Setup permission? {hasViewSetupPermission}
+        <br>
+        Does the user have Custom Permission assigned? {hasCustomPermssionAssigned}
+    </lightning-card>
+</template>

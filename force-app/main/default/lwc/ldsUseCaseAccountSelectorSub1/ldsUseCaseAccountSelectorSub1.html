@@ -1,0 +1,38 @@
+<template>
+    <lightning-card title="Account Summary">
+        <div class="slds-m-around_medium">
+            <div class="slds-grid slds-wrap" lwc:if={dataReceived}>
+                <div class="slds-col slds-size_1-of-2 slds-m-bottom_medium">
+                    <b>Account Name: </b>{accountInfo.Name}
+                </div>
+                <div class="slds-col slds-size_1-of-2 slds-m-bottom_medium">
+                    <b>Rating: </b>{accountInfo.Rating}
+                </div>
+                <div class="slds-col slds-size_1-of-2 slds-m-bottom_medium">
+                    <b>Phone: </b>{accountInfo.Phone}
+                </div>
+                <div class="slds-col slds-size_1-of-2 slds-m-bottom_medium">
+                    <b>Website: </b>{accountInfo.Website}
+                </div>
+                <div class="slds-col slds-size_1-of-2 slds-m-bottom_medium">
+                    <b>Industry: </b>{accountInfo.Industry}
+                </div>
+                <div class="slds-col slds-size_1-of-2 slds-m-bottom_medium">
+                    <b>Active: </b>{accountInfo.Active__c}
+                </div>
+                <div class="slds-col slds-size_1-of-2 slds-m-bottom_medium">
+                    <b>Annual Revenue: </b>{accountInfo.AnnualRevenue}
+                </div>
+                <div class="slds-col slds-size_1-of-2 slds-m-bottom_medium">
+                    <b>Number Of Employees: </b>{accountInfo.NumberOfEmployees}
+                </div>
+                <div class="slds-col slds-size_2-of-2 slds-m-bottom_medium">
+                    <b>Description: </b>{accountInfo.Description}
+                </div>
+            </div>
+            <div lwc:else>
+                <h1>Please select an Account.</h1>
+            </div>
+        </div>
+    </lightning-card>
+</template>

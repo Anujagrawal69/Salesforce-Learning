@@ -1,0 +1,22 @@
+<template>
+    <lightning-card title="Static Resource Usage">
+        <img src={src} alt="Image is not loading..." height="200px" width="100px">
+        <br>
+        URL: {src}
+    </lightning-card>
+    <lightning-card title="Custom Label Usage">
+        <template lwc:if={show}>
+            You are in Production!
+        </template>
+        <template lwc:else>
+            You are in Sandbox!
+        </template>
+    </lightning-card>
+    <lightning-card title="SVG Usage">
+        {showSvg} <br>
+        <img src={showSvg} alt="SVG did not load">
+        <br>
+        A file was created with .svg extension that contains svg tag and code. It was mentioned that Id property should
+        be added to the svg tag to use it in LWC.
+    </lightning-card>
+</template>

@@ -1,0 +1,11 @@
+<template>
+    <lightning-card title="Wire Use Case 2">
+        <div class="slds-m-around_large">
+            <template for:each={accountList} for:item="account">
+                <li key={account.Id}>
+                    <b>Account Id: {account.Id} </b> - {account.Website} - {account.Industry} - {account.Phone}
+                </li>
+            </template>
+        </div>
+    </lightning-card>
+</template>

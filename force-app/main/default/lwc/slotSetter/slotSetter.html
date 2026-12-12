@@ -1,0 +1,22 @@
+<template>
+    <lightning-card title="Slot Setter">
+        Below is the Slot Child Setter<br>
+        <c-slot-child-setter>
+            <div>In 'Slot Child Setter', a slot tag is used which is used to catch this 'Slot Setter' passed data.</div>
+        </c-slot-child-setter>
+        <br>
+        Above is the Slot Child Setter
+        <br>
+        Calling Conditional Rendering component below
+        <c-component-one>
+            <div>'Component One' does not have any slot tag available, hence, slot, passed to 'Component One' component
+                for trial purpose, won't be visible.</div>
+        </c-component-one>
+        <c-slot-child-setter>
+            This should show data according to the 'name' property used inside 'Slot Child Setter' rather than used in 'Slot Setter'
+            <div slot="footer">Footer</div>
+            <div slot="header">Header</div>
+            <div slot="body">Body</div>
+        </c-slot-child-setter>
+    </lightning-card>
+</template>

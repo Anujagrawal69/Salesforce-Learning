@@ -1,0 +1,9 @@
+<template>
+    <lightning-card title="Wire Decorator Usage">
+        <template for:each={accountList.data} for:item="account">
+            <li key={account.Id}>
+                <b>{account.Name}</b> - {account.Website} - {account.Industry} - {account.Phone}
+            </li>
+        </template>
+    </lightning-card>
+</template>

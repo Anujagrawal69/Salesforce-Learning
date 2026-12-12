@@ -1,0 +1,21 @@
+<template>
+    <lightning-card title="For:Each Working 02">
+        <template for:each={taskList} for:item="task">
+            {task.taskNumber} - {task.taskName} - {task.taskPriority}
+            <br key={task}>
+        </template>
+    </lightning-card>
+    <lightning-card title="Iterator Working 02">
+        <template iterator:task={taskList}>
+            <div key={task}>
+                <template lwc:if={task.first}>
+                    {task.index} Task:
+                </template>
+                <template lwc:elseif={task.last}>
+                    {task.index} Task:
+                </template>
+                {task.value.taskName} - {task.value.taskPriority}
+            </div>
+        </template>
+    </lightning-card>
+</template>

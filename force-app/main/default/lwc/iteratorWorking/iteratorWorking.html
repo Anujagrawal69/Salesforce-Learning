@@ -1,0 +1,22 @@
+<template>
+    <lightning-card>
+        <template for:each={taskList} for:item="task">
+            <div key={taskNumber}>
+                {task.taskName} - {task.taskPriority}
+            </div>
+        </template>
+    </lightning-card>
+    <lightning-card>
+        <template iterator:task={taskList}>
+            <div key={task}>
+                <template lwc:if={task.first}>
+                    <p><b> Top Priority task is {task.value.taskName} - {task.value.taskPriority}.</b></p>
+                </template>
+                {task.value.taskName} - {task.value.taskPriority}
+                <template lwc:if={task.last}>
+                    <p><b>Least Priority task is {task.value.taskName} - {task.value.taskPriority}.</b></p>
+                </template>
+            </div>
+        </template>
+    </lightning-card>
+</template>

@@ -1,0 +1,9 @@
+<template>
+    <lightning-card title="Wire Use Case with Parameter">
+        <template for:each={accountList} for:item="account">
+            <li key={account.Id} class="slds-m-left_medium">
+                <b>{account.Name}</b> - {account.Industry} - {account.Phone} - {account.SLA__c}
+            </li>
+        </template>
+    </lightning-card>
+</template>

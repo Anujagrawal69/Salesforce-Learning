@@ -1,0 +1,24 @@
+<template>
+    <lightning-card title="Contacts Related to the Account">
+        <table class="slds-m-around_small">
+            <thead>
+                <tr>
+                    <th>Contact Name</th>
+                    <th>Phone</th>
+                    <th>Email</th>
+                    <th>Department</th>
+                </tr>
+            </thead>
+            <tbody>
+                <template for:each={contactList} for:item="contact">
+                    <tr key={contact.Id}>
+                        <td>{contact.Name}</td>
+                        <td>{contact.Phone}</td>
+                        <td>{contact.Email}</td>
+                        <td>{contact.Department}</td>
+                    </tr>
+                </template>
+            </tbody>
+        </table>
+    </lightning-card>
+</template>

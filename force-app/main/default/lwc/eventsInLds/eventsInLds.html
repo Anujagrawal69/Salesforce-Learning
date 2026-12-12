@@ -1,0 +1,17 @@
+<template>
+    <lightning-card title="Events in LDS">
+        <div class="slds-m-around_medium">
+            <lightning-record-edit-form object-api-name={objectApiName} onsubmit={onSubmitHandler}
+                onsuccess={onSuccessHandler}>
+                <lightning-messages></lightning-messages>
+                <lightning-input-field field-name='Subject'></lightning-input-field>
+                <lightning-input-field field-name='Priority'></lightning-input-field>
+                <lightning-input-field field-name='Origin'></lightning-input-field>
+                <lightning-input-field field-name='SLAViolation__c'></lightning-input-field>
+                <lightning-button type="submit" label="Create Case" variant="brand"></lightning-button>
+                <lightning-button class="slds-m-left_medium" type="reset" label="Reset"
+                    variant="outline"></lightning-button>
+            </lightning-record-edit-form>
+        </div>
+    </lightning-card>
+</template>

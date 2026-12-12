@@ -1,0 +1,16 @@
+<template>
+    <lightning-card title="Parent Component">
+        <div class="slds-m-around_medium">
+            This is parent component <br>
+            <template lwc:if={isEventReceived}>
+                Employee Id: {empDetails.empId} -------- Employee Name: {empDetails.empName}
+            </template>
+            <template lwc:else>Data Not Found!</template>
+        </div>
+    </lightning-card>
+    <lightning-card title="Child Component">
+        <div class="slds-m-around_medium">
+            <c-child-event-trigger onproductdetails={handleProductDetails}></c-child-event-trigger>
+        </div>
+    </lightning-card>
+</template>

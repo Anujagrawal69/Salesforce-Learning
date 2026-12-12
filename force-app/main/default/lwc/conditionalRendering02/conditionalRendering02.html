@@ -1,0 +1,12 @@
+<template>
+    <lightning-card title="Conditional Rendering 2">
+        <lightning-button variant="base" label="Show1" onclick={handleClick1}></lightning-button>
+        <lightning-button variant="base" label="Show2" onclick={handleClick2}></lightning-button>
+        <template lwc:if={show1}>
+            I'm show1
+        </template>
+        <template lwc:if={show2}>
+            I'm show2
+        </template>
+    </lightning-card>
+</template>
